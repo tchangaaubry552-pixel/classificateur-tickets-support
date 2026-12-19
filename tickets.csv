@@ -1,0 +1,157 @@
+texte,categorie
+"Je ne recois plus mes mails",messagerie
+"Mon email ne s'envoie pas, il reste dans la boite d'envoi",messagerie
+"Outlook ne s'ouvre plus et mes mails sont introuvables",messagerie
+"Je n'arrive pas a ouvrir ma boite mail depuis hier",messagerie
+"Mon gmail ne se synchronise plus avec mon telephone",messagerie
+"Je ne recois  plus mes mails  depuis ce matin sur mon poste",acces_compte
+"Je n'ai plus internet depuis ce matin sur mon poste",reseau
+"Le wifi se déconnecte toutes les dix minutes",reseau
+"Impossible d'accéder au serveur de fichiers partagé",reseau
+"Mon ordinateur est connecté mais aucune page ne s'ouvre",reseau
+"Le VPN ne se connecte plus depuis chez moi",reseau
+"La connexion internet est très lente dans tout le bureau",reseau
+"Je ne vois plus les dossiers réseau du service comptabilité",reseau
+"Le câble réseau de mon bureau semble débranché, pas de connexion",reseau
+"Le wifi invité n'apparaît plus dans la liste",reseau
+"Message d'erreur adresse IP en conflit sur mon poste",reseau
+"Je n'arrive pas à me connecter au réseau de l'entreprise",reseau
+"Le site de l'intranet est inaccessible depuis ce matin",reseau
+"Mon poste n'obtient plus d'adresse IP automatiquement",reseau
+"Le lecteur réseau Z ne se monte plus au démarrage",reseau
+"Coupures internet répétées dans la salle de réunion",reseau
+"Le switch du deuxième étage clignote en orange, plus de réseau",reseau
+"Ping vers le serveur impossible, délai dépassé",reseau
+"Certains sites ne s'ouvrent pas alors que d'autres fonctionnent",reseau
+"La connexion au partage de fichiers est très lente",reseau
+"Mon portable ne trouve aucun réseau wifi au bureau",reseau
+"Le DNS ne répond pas, les sites affichent une erreur de résolution",reseau
+"Plus de réseau dans toute l'agence depuis une heure",reseau
+"Je suis connecté au wifi mais sans accès à internet",reseau
+"Le pare-feu bloque l'accès à l'application métier",reseau
+"Impossible de me connecter à distance au bureau par bureau à distance",reseau
+"Le débit internet est très faible pendant les visioconférences",reseau
+"Le point d'accès wifi du couloir ne fonctionne plus",reseau
+"Le routeur de l'agence redémarre tout seul",reseau
+"Mon poste affiche réseau non identifié",reseau
+"Je n'arrive pas à joindre le serveur depuis le site distant",reseau
+"J'ai oublié mon mot de passe Windows",acces_compte
+"Mon compte est verrouillé après plusieurs essais",acces_compte
+"Mon mot de passe a expiré et je ne peux pas le changer",acces_compte
+"Je n'ai pas accès au dossier partagé des ressources humaines",acces_compte
+"Un nouvel employé a besoin d'un compte et d'une adresse de connexion",acces_compte
+"Je demande l'accès en lecture au dossier du projet client",acces_compte
+"Réinitialiser le mot de passe de mon compte",acces_compte
+"Le code de double authentification ne fonctionne plus sur mon téléphone",acces_compte
+"Mon compte a été désactivé après mon retour de congé",acces_compte
+"Je change de service et mes accès doivent être mis à jour",acces_compte
+"Un employé a quitté l'entreprise, il faut supprimer son compte",acces_compte
+"Je n'arrive plus à me connecter à ma session, identifiant refusé",acces_compte
+"Accès refusé quand j'ouvre le dossier de la direction",acces_compte
+"Demande de création d'un compte pour un stagiaire",acces_compte
+"Je ne reçois plus le code de vérification par SMS",acces_compte
+"Mon badge ne m'ouvre plus la porte du service",acces_compte
+"Le mot de passe temporaire envoyé ne fonctionne pas",acces_compte
+"Je veux ajouter un collègue au groupe d'accès du dossier commun",acces_compte
+"Session Windows bloquée, mot de passe incorrect alors que je suis sûr",acces_compte
+"Comment changer mon mot de passe qui expire demain",acces_compte
+"Besoin d'une autorisation pour accéder à la base de données clients",acces_compte
+"Mon compte est bloqué sur l'application de gestion",acces_compte
+"Demande de retrait des droits d'un ancien responsable",acces_compte
+"Mon identifiant n'est pas reconnu sur le portail interne",acces_compte
+"L'utilisateur n'a pas les permissions pour modifier les fichiers du dossier",acces_compte
+"Je veux réinitialiser mon code PIN de session",acces_compte
+"Création d'un compte administrateur pour le nouveau technicien",acces_compte
+"Le compte partagé de l'accueil ne fonctionne plus, mot de passe inconnu",acces_compte
+"Je n'arrive pas à m'authentifier, le mot de passe est refusé à chaque fois",acces_compte
+"Ajout d'un utilisateur dans le groupe comptabilité",acces_compte
+"Mon écran reste noir au démarrage",materiel
+"L'ordinateur ne s'allume plus du tout",materiel
+"Le clavier ne répond plus, certaines touches sont bloquées",materiel
+"L'imprimante affiche bourrage papier",materiel
+"La souris ne fonctionne plus",materiel
+"Mon portable surchauffe et s'éteint tout seul",materiel
+"Le ventilateur de l'unité centrale fait beaucoup de bruit",materiel
+"L'imprimante n'imprime plus, voyant rouge allumé",materiel
+"Le disque dur fait un bruit de cliquetis",materiel
+"L'écran est fissuré après une chute",materiel
+"La batterie du portable ne tient plus que vingt minutes",materiel
+"Le scanner ne se connecte plus à l'ordinateur",materiel
+"Les ports USB de mon poste ne détectent plus rien",materiel
+"Besoin d'un deuxième écran pour mon poste de travail",materiel
+"L'ordinateur redémarre sans prévenir pendant que je travaille",materiel
+"Le chargeur de mon portable ne marche plus",materiel
+"L'imprimante sort des pages avec des lignes noires",materiel
+"Écran qui clignote et affiche des lignes verticales",materiel
+"Le casque USB n'est plus détecté et le micro est cassé",materiel
+"Le bloc d'alimentation du poste semble défaillant",materiel
+"Il faut remplacer la cartouche d'encre de l'imprimante du couloir",materiel
+"La webcam de mon portable ne s'allume plus",materiel
+"Mon ordinateur fixe émet des bips au démarrage",materiel
+"Le disque dur est plein ou défaillant, l'ordinateur plante",materiel
+"Le lecteur de badge est en panne à l'entrée",materiel
+"Le projecteur de la salle de réunion ne s'allume pas",materiel
+"Il manque de la mémoire vive, je souhaite une extension de RAM",materiel
+"La station d'accueil ne charge plus mon portable",materiel
+"Le téléphone IP de mon bureau n'a plus de tonalité",materiel
+"Touche entrée cassée sur mon clavier, demande de remplacement",materiel
+"Excel se ferme tout seul quand j'ouvre un gros fichier",logiciel
+"Je n'arrive pas à installer la dernière version du logiciel de comptabilité",logiciel
+"Windows affiche un écran bleu après la mise à jour",logiciel
+"L'application de gestion plante au lancement",logiciel
+"Word ne m'enregistre plus mes documents",logiciel
+"Besoin d'installer Adobe Reader sur mon poste",logiciel
+"Le logiciel de facturation affiche une erreur de base de données",logiciel
+"Mon antivirus signale un fichier suspect",logiciel
+"Teams ne s'ouvre plus après la mise à jour",logiciel
+"Mon ordinateur est devenu très lent depuis hier",logiciel
+"Erreur lors de la mise à jour de Windows, code 0x80070057",logiciel
+"Le navigateur affiche beaucoup de publicités, je pense à un virus",logiciel
+"Impossible d'ouvrir un fichier PDF, message d'erreur",logiciel
+"La licence de mon logiciel a expiré",logiciel
+"Le logiciel de paie ne s'ouvre pas après le redémarrage",logiciel
+"Je souhaite installer Python sur mon poste",logiciel
+"PowerPoint se fige quand j'ajoute une image",logiciel
+"L'application métier affiche une page blanche",logiciel
+"Mon système Linux ne démarre plus après une mise à jour",logiciel
+"Le logiciel de sauvegarde indique une erreur de sauvegarde",logiciel
+"Mon poste affiche des fenêtres publicitaires intempestives",logiciel
+"Comment désinstaller un programme qui refuse de se supprimer",logiciel
+"Un pilote d'imprimante ne s'installe pas correctement",logiciel
+"Access ne se connecte plus à la base de données",logiciel
+"Le formatage des dates est incorrect dans le tableur après une mise à jour",logiciel
+"OpenText affiche une erreur à l'ouverture des documents",logiciel
+"L'ordinateur reste bloqué sur Préparation de Windows",logiciel
+"Besoin d'une machine virtuelle Linux pour tester une application",logiciel
+"Mon logiciel de visioconférence n'arrive pas à utiliser le micro",logiciel
+"La mise à jour de l'antivirus échoue depuis trois jours",logiciel
+"Je ne reçois plus mes courriels depuis ce matin",messagerie
+"Mon Outlook affiche déconnecté",messagerie
+"Ma boîte aux lettres est pleine, je ne peux plus envoyer",messagerie
+"Mes courriels partent en courrier indésirable chez le destinataire",messagerie
+"Je reçois beaucoup de courriels suspects qui demandent mon mot de passe",messagerie
+"Impossible de configurer ma messagerie sur mon téléphone",messagerie
+"Les invitations de réunion ne s'affichent plus dans mon calendrier",messagerie
+"J'ai supprimé un courriel important par erreur, peut-on le récupérer",messagerie
+"Besoin d'une adresse courriel pour le nouveau service",messagerie
+"La pièce jointe est trop volumineuse et le message est refusé",messagerie
+"Mon calendrier partagé n'est plus synchronisé",messagerie
+"Outlook me redemande sans cesse mon mot de passe de messagerie",messagerie
+"Je veux créer une liste de diffusion pour mon équipe",messagerie
+"Les messages envoyés restent bloqués dans la boîte d'envoi",messagerie
+"Ma signature de courriel a disparu",messagerie
+"Mettre en place une réponse automatique pendant mes congés",messagerie
+"Courriel reçu non conforme, je pense à un hameçonnage",messagerie
+"Je ne peux pas envoyer de courriel à une adresse externe",messagerie
+"Les anciens courriels archivés sont introuvables",messagerie
+"Je veux partager ma boîte aux lettres avec mon assistante",messagerie
+"Le carnet d'adresses ne contient pas les nouveaux employés",messagerie
+"Outlook plante quand j'ouvre un message avec une pièce jointe",messagerie
+"Mes courriels arrivent avec plusieurs heures de retard",messagerie
+"Je reçois un message rejeté par le serveur lorsque j'écris à un client",messagerie
+"Demande de redirection du courriel d'un employé parti",messagerie
+"Les contacts de mon téléphone ne sont plus synchronisés avec Outlook",messagerie
+"Je veux restaurer des messages du dossier supprimé",messagerie
+"La boîte de réception partagée de l'accueil ne reçoit plus rien",messagerie
+"Le filtre anti-spam bloque des messages légitimes de mes fournisseurs",messagerie
+"Impossible d'ouvrir l'application de messagerie web, page d'erreur",messagerie
